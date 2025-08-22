@@ -1,0 +1,59 @@
+.page {
+  display: flex;
+  justify-content: center;
+  padding: 2rem 1rem;
+}
+
+.curso-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  max-width: 500px;
+  width: 100%;
+  background: #ffffff;
+  padding: 2rem 1.5rem;
+  border-radius: 16px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.curso-avatar {
+  width: 120px;
+  height: 120px;
+  margin-bottom: 1rem;
+}
+
+.curso-avatar img {
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.curso-container {
+  text-align: center;
+  gap: 1rem;
+}
+
+.curso-container strong {
+  display: block;
+  font-size: 20px;
+  color: #333333;
+  margin-bottom: 0.5rem;
+}
+
+.curso-container p {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #555555;
+  margin: 0;
+}
+
+ion-button {
+  --border-radius: 25px;
+  font-weight: bold;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+ion-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}

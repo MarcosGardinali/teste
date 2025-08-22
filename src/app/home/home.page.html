@@ -1,20 +1,24 @@
 <ion-header [translucent]="true">
-  <ion-toolbar>
+  <ion-toolbar color="warning">
     <ion-title>
-      Blank
+      VESTIBULAR - FATEC GARÇA
     </ion-title>
   </ion-toolbar>
 </ion-header>
 
 <ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Blank</ion-title>
-    </ion-toolbar>
-  </ion-header>
+  <div class="page">
+    <div class="overlay">
+      <div class="container">
+        <strong>🚀 Construa seu futuro na Fatec Garça!</strong>
+        <p>Cursos gratuitos, de qualidade e com foco no mercado de trabalho.</p>
+        <p>👉 Inscreva-se já no Vestibular Fatec Garça e garanta sua vaga!</p>
 
-  <div id="container">
-    <strong>Ready to create an app?</strong>
-    <p>Start with Ionic <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a></p>
+        <ion-button color="success" shape="round" expand="block" fill="solid" (click)="sobre()">
+          <ion-icon slot="start" name="information-circle"></ion-icon>
+          Sobre
+        </ion-button>
+      </div>
+    </div>
   </div>
 </ion-content>

@@ -1,27 +1,55 @@
-#container {
+.page {
+  position: relative;
+  min-height: 100%;
+  background-image: url("https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2020/10/Fatec-Garc%CC%A7a-enviada-cps.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position-x: 30%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.overlay {
+  background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.6));
+  width: 100%;
+  max-width: 500px;
+  border-radius: 16px;
+  padding: 2rem;
   text-align: center;
-
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: 50%;
-  transform: translateY(-50%);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.4);
 }
 
-#container strong {
-  font-size: 20px;
-  line-height: 26px;
+.container strong {
+  display: block;
+  font-size: 24px;
+  color: #fff;
+  line-height: 1.4;
+  margin-bottom: 1rem;
 }
 
-#container p {
+.container p {
   font-size: 16px;
-  line-height: 22px;
-
-  color: #8c8c8c;
-
-  margin: 0;
+  color: #f0f0f0;
+  margin: 0.5rem 0;
+  line-height: 1.5;
+  font-weight: 500;
 }
 
-#container a {
-  text-decoration: none;
+ion-button {
+  margin-top: 1.5rem;
+  font-weight: bold;
+  --border-radius: 25px;
+  --box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+ion-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.4);
+}
+
+ion-icon {
+  color: #fff;
 }
